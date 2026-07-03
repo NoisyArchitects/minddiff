@@ -1,0 +1,14 @@
+{
+  "sha": "2af638276ed086d56ec40e8d5ee3cf9a7ca9867a",
+  "message": "chore: release 1.1.5\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",
+  "timestamp": "2026-07-01T15:22:09+05:30",
+  "associatedSessions": [
+    "session-2026-07-01T09-00-31-142Z-e407",
+    "session-2026-07-01T09-01-06-524Z-xf6u"
+  ],
+  "filesChanged": [
+    "CHANGELOG.md",
+    "package-lock.json",
+    "package.json"
+  ]
+}
