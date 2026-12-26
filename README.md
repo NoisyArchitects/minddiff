@@ -1,5 +1,15 @@
 # MindDiff
 
+> **Minddiff is archived.**
+>
+> I built Minddiff to be a black box for your code: it saved the "why" behind each commit from your chats with AI agents.
+>
+> For version 2, I trained a small model that runs on your laptop, using 800 labelled lines from my own coding chats. It got about 7 in 10 right in testing. On a real project, most of what it picked was still noise.
+>
+> I stopped because asking your agent to write the why at each commit does the job better. I'm not releasing the model, because AI companies' rules on training with their outputs are strict and not always clear.
+>
+> I learned a lot making it. Thanks to everyone who tried it.
+
 > Preserving cognitive traces alongside repository evolution.
 
 MindDiff is a **Developer Continuity Engine** for AI-assisted and terminal-heavy engineering workflows. It captures the session around a change, preserves the reasoning and constraints behind it, and links that context back to the Git history you already trust.
